@@ -48,10 +48,10 @@ Luxe Beauty Salon is a front-end website project focused on presenting a polishe
 ![Appointment Form](luxe-screenshots/appointment-form.png)
 
 ### Mobile Home
-![Mobile Home](luxe-screenshots/mobile-home.png)
+![Mobile Home](luxe-screenshots/mobille-home.png)
 
 ### Mobile-nav
-![Mobile-nav](luxe-screenshots/mobile-na.png)
+![Mobile-nav](luxe-screenshots/mobile-nav.png)
 
 ## Run Locally
 
