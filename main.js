@@ -21,7 +21,7 @@
      1. HELPERS & CONFIG
   --------------------------------------------------------- */
   const $ = (selector, ctx = document) => ctx.querySelector(selector);
-  const $ = (selector, ctx = document) =>
+  const $$ = (selector, ctx = document) =>
     Array.from(ctx.querySelectorAll(selector));
 
   // Graceful fallback for missing gallery/service images (including lightbox images).
