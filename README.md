@@ -2,7 +2,7 @@
 
 A responsive beauty salon website built with **HTML5, CSS3, and JavaScript**. The project presents salon services, introduces the team, and provides an image gallery and an appointment request interface.
 
-**Live** **Demo**: https://naveed332.github.io/luxe-beauty-salon/
+**Live Demo**: https://naveed332.github.io/luxe-beauty-salon/
 
 ## Overview
 
