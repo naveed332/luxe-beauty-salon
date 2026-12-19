@@ -2,7 +2,7 @@
 
 A responsive beauty salon website built with **HTML5, CSS3, and JavaScript**. The project presents salon services, introduces the team, and provides an image gallery and an appointment request interface.
 
-Live Demo: https://naveed332.github.io/luxe-beauty-salon/
+**Live** **Demo**: https://naveed332.github.io/luxe-beauty-salon/
 
 ## Overview
 
@@ -29,7 +29,20 @@ Luxe Beauty Salon is a front-end website project focused on presenting a polishe
 
 ## Screenshots
 
-Screenshots will be added here.
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Services
+![Services](screenshots/services.png)
+
+### About & Team
+![About Team](screenshots/about-team.png)
+
+### Gallery
+![Gallery](screenshots/gallery.png)
+
+### Appointment Form
+![Appointment Form](screenshots/appointment-form.png)
 
 ## Run Locally
 
