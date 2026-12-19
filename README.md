@@ -75,6 +75,7 @@ luxe-beauty-salon/
 ├── style.css
 ├── main.js
 └── images/
+└── luxe-screenshots/
 ```
 
 ## Current Scope and Limitations
