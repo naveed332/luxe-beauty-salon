@@ -30,19 +30,19 @@ Luxe Beauty Salon is a front-end website project focused on presenting a polishe
 ## Screenshots
 
 ### Homepage
-![Homepage](screenshots/homepage.png)
+![Homepage](luxe-screenshots/homepage.png)
 
 ### Services
-![Services](screenshots/services.png)
+![Services](luxe-screenshots/services.png)
 
 ### About & Team
-![About Team](screenshots/about-team.png)
+![About Team](luxe-screenshots/about-team.png)
 
 ### Gallery
-![Gallery](screenshots/gallery.png)
+![Gallery](luxe-screenshots/gallery.png)
 
 ### Appointment Form
-![Appointment Form](screenshots/appointment-form.png)
+![Appointment Form](luxe-screenshots/appointment-form.png)
 
 ## Run Locally
 
