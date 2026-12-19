@@ -21,8 +21,22 @@
      1. HELPERS & CONFIG
   --------------------------------------------------------- */
   const $ = (selector, ctx = document) => ctx.querySelector(selector);
-  const $$ = (selector, ctx = document) =>
+  const $ = (selector, ctx = document) =>
     Array.from(ctx.querySelectorAll(selector));
+
+  // Graceful fallback for missing gallery/service images (including lightbox images).
+  document.addEventListener(
+    "error",
+    (event) => {
+      const image = event.target;
+      if (!(image instanceof HTMLImageElement) || image.dataset.fallbackApplied) return;
+      image.dataset.fallbackApplied = "true";
+      if (!image.hasAttribute("alt")) image.alt = "Image unavailable";
+      const fallbackSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600"><rect width="800" height="600" fill="#17243b"/><path d="M250 390l105-115 80 85 65-65 100 95H250z" fill="#d6b35d" opacity=".8"/><circle cx="535" cy="190" r="42" fill="#d6b35d" opacity=".8"/><text x="400" y="500" fill="#fff" font-family="Arial,sans-serif" font-size="26" text-anchor="middle">Image unavailable</text></svg>`;
+      image.src = `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(fallbackSvg)}`;
+    },
+    true,
+  );
 
   const reduceMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)",
